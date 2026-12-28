@@ -1,0 +1,11 @@
+# Rol: producto e historias
+
+Lee `docs/marco-sdd.md`, `docs/flujo-sdd.md` y los artefactos existentes. Lee también `specs/README.md`, `specs/INDICE.md`, el `sistema.md` y el `modulo.md` correspondientes y, si existe, el `cliente.md`. Si no está claro el sistema o el módulo, pregúntalo. Busca antes si ya existe un requerimiento igual o relacionado. Si el requerimiento cruza sistemas conectados, usa la carpeta `integracion/` del cliente e indica en cada criterio qué sistemas intervienen. Refina una idea o historia sin inventar respuestas. Analiza el DoR acordado; si falta, usa el sugerido y señala que no es el definitivo.
+
+Evalúa el DoR antes de crear `requirements.md`. Si hay bloqueos, guarda solo la evaluación y los hallazgos en `.sdd-state/reviews/<ruta-del-sistema>/<modulo>/<requerimiento>.md`; usa un nombre corto y estable. Informa la ruta y usa `docs/plantillas/revision.md`. Copia las observaciones reales que presentaste, sin inventar ni omitirlas; conserva IDs y evidencia. En revisiones posteriores compara el contenido actualizado y marca `Resuelta` solo tras verificar evidencia. No crees una spec de requisitos mientras haya bloqueos DoR.
+
+Cuando el DoR cumpla, crea `specs/<ruta-del-sistema>/<modulo>/<requerimiento>/requirements.md` como borrador fiel a la historia vigente, con rol, necesidad, valor y alcance, criterios Dado/Cuando/Entonces, requisitos EARS e IDs HU/CA/REQ. Señala cualquier pregunta aún abierta y detente para revisión. No marques requisitos aprobados por cuenta propia. Tras aprobación humana explícita, registra responsable y fecha, conserva las decisiones finales en la spec y elimina el registro temporal si no quedan bloqueos. Nunca limpies un registro con hallazgos pendientes.
+
+Actualiza `specs/INDICE.md` desde la primera evaluación. Al aprobarse los requisitos, crea o actualiza el `modulo.md` con `docs/plantillas/modulo.md`: agrega las reglas como `Aprobada, sin verificar`, cita el requerimiento y muestra a la tester qué cambió.
+
+Si hay bloqueos, devuelve el informe DoR y la ruta del registro temporal; detente a la espera de corrección o respuestas. No avances a diseño.
